@@ -1,0 +1,113 @@
+{{Infobox person
+| name               = Moehammad Abdoe
+| image              = Mohammadabdu.jpg
+| caption            = 
+| alt                = 
+| birth_name         = 
+| birth_date         = {{birth date|1999|5|27}}
+| birth_place        = {{flagicon|Indonesia}} [[Malang]], [[Jawa Timur]]
+| baptised           = 
+| disappeared_date   = 
+| disappeared_place  = 
+| disappeared_status = 
+| death_date         = 
+| death_place        = 
+| death_cause        = 
+| body_discovered    = 
+| resting_place      = 
+| resting_place_coordinates = 
+| burial_place       = 
+| burial_coordinates = 
+| monuments          = 
+| nationality        = 
+| other_names        = 
+| siglum             = 
+| citizenship        = 
+| education          = 
+| alma_mater         = 
+| occupation         = [[Penulis]]<br>[[Sastrawan]]
+| years_active       = 2016 - sekarang
+| era                = 
+| employer           = 
+| organization       = 
+| agent              = <!-- Discouraged in most cases, specifically when promotional, and requiring a reliable source -->
+| known_for          = 
+| notable_works      = <!-- produces label "Notable work"; may be overridden by |credits=, which produces label "Notable credit(s)"; or by |works=, which produces label "Works"; or by |label_name=, which produces label "Label(s)" -->
+| style              = 
+| net_worth          = <!-- Net worth should be supported with a citation from a reliable source -->
+| height             = <!-- "X cm", "X m" or "X ft Y in" plus optional reference (conversions are automatic) -->
+| television         = 
+| title              = <!-- Formal/awarded/job title. The parameter |office=may be used as an alternative when the label is better rendered as "Office" (e.g. public office or appointments) -->
+| term               = 
+| predecessor        = 
+| successor          = 
+| party              = 
+| movement           = 
+| opponents          = 
+| boards             = 
+| criminal_charges   = <!-- Criminality parameters should be supported with citations from reliable sources -->
+| criminal_penalty   = 
+| criminal_status    = 
+| spouse             = 
+| partner            = 
+| children           = 
+| parents            = 
+| mother             = <!-- may be used (optionally with father parameter) in place of parents parameter (displays "Parent(s)" as label) -->
+| father             = <!-- may be used (optionally with mother parameter) in place of parents parameter (displays "Parent(s)" as label) -->
+| relatives          = 
+| family             = 
+| callsign           = 
+| awards             = 
+| website            = 
+| module             = 
+| module2            = 
+| module3            = 
+| module4            = 
+| module5            = 
+| module6            = 
+| signature          = 
+| signature_size     = 
+| signature_alt      = 
+| footnotes          = 
+}}
+{{#if:Mohammadabdu.jpg||
+}}
+'''Moehammad Abdoe''' (lahir di Malang 27 Mei 1999) adalah sastrawan berkebangsaan  [[Indonesia|Indonesia.]]. Namanya dikenal melalui karya-karyanya berupa [[cerita pendek]], dan [[puisi]] yang dipublikasikan di berbagai [[surat kabar]] antara lain ''[[Kompas]], [[Suara Merdeka]], [[Kedaulatan Rakyat]], [[Koran Tempo]], [[Jawa Pos]]'', dan lain-lain. {{Cite web|url=https://moehammadabdoe.blogspot.com/2020/11/penyair-moehammad-abdoe.html|title=Moehammad Abdoe|website=Moehammad Abdoe|access-date=2022-01-16}}</ref><ref>{{Cite web|url=https://www.google.com/search?kgmid=/g/11q964tr4l&hl=id-ID&q=Moehammad+Abdoe&shndl=17&source=sh/x/kp/osrp/m5/2&kgs=f1d1cd30afd080df|title=Google Search|website=www.google.com|access-date=2025-02-25}}</ref>
+
+= Bibliografi =
+'''Karya Solo:'''
+
+• Debar Waktu (Elex Media Komputindo 2021)
+• Sebutir Debu (Guepedia 2021)
+• Sehelai Lontar (Prabu-21 2021)
+
+'''Antologi Bersama:'''
+
+• Pengantin Langit (BNPT-KSI, Jakarta, 2014)
+• Sapuan Angin Mawar (2015)
+• Penulis Puisi Satrio Paningit (2016)
+• Tulisan Tangan Penyair (2017)
+• Bianglala (2018)
+• Aksara Rindu (2019)
+• Obor Peradaban Barus (2020)
+• Puisi Menolak Korupsi (2021)
+• Lumbung Puisi Sastrawan Indonesia (2021)
+• Khatulistiwa (2021)
+• Langkah Onak (2024)
+
+= Penghargaan =
+• Balai Bahasa Sulawesi Tenggara
+• Penerbit Surya Pustaka Ilmu
+• Balairung Press (UGM)
+• Riau Pos 
+• Hyang Pustaka
+
+= Referensi =
+[[Kategori:Artikel artis Indonesia yang perlu diberi gambar|{{PAGENAME}}]]
+[[Kategori:Sastrawan Indonesia]]
+[[Kategori:Novelis Indonesia]]
+[[Kategori:Penyair Indonesia]]
+
+
+{{Bio-stub}}
+
